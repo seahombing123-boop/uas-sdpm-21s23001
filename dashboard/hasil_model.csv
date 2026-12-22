@@ -1,0 +1,5 @@
+model,precision,recall,f1,pr_auc,kecolongan,alarm_palsu
+LogReg,0.685,0.611,0.645,0.7,155,112
+MLP,0.667,0.643,0.655,0.689,142,128
+Deep,0.662,0.636,0.649,0.69,145,129
+AE+Classifier,0.637,0.618,0.628,0.661,152,140
